@@ -12,3 +12,4 @@ WindowsのMusicフォルダ（C:\Users\ユーザー名\Music）からMP3など�
 - mutagen
 - pygame
 - pillow
+
